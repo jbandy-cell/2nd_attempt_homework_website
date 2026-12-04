@@ -2,7 +2,7 @@
 body{
     font-family: Georgia, 'Times New Roman', Times, serif;
     background-color: linear-gradient(135deg,hsl(227, 92%, 30%),#063b9e 55%,#071638);
-    color:#b8ddff;
+    color:#0071db;
     margin:0;
     padding: 0;
     line-height: 1.6;
@@ -11,7 +11,7 @@ body{
 /*Header*/
 header{
     background-color: linear-gradient(blue,#013f79);
-    color:#b8ddff;
+    color:#0071db;
     text-align: center;
     padding: 40px 20px;
     border-bottom: 4px solid black;
@@ -22,7 +22,7 @@ margin-bottom: 10px;
 }
 
 header p{
-    color:#b8ddff;
+    color:#0071db;
     font-size: 18px;
 }
 
@@ -122,7 +122,7 @@ section li{
 
 footer{
     background-color: hsl(244, 94%, 31%);
-    color: #b8ddff;
+    color: #0071db;
     text-align: center;
     padding: 20px;
     margin-top: 40px;
