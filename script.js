@@ -1,5 +1,7 @@
 const form = document.getElementById('contactForm');
 const apiResult = document.getElementById('apiResult');
+console.log("JS file connected!");
+
 
 const fields = [
   { input: document.getElementById('fullname'), error: document.getElementById('fullNameError'), name: 'Full Name' },
